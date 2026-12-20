@@ -1,0 +1,119 @@
+pos	file	tag	lang	records	first_id	last_id	ds_file_no	ds_section_title	text_found_in_ds_section	ds_text_hit_rate	other_tags_in_file
+1	00009f0e.sir	a01b	en	202	A01b_000_000_01_00	A01b_020_080_04_00	2	INTRODUCTION	a01b	73%	
+2	000011c9.sir	a01b	ja	216	A01b_000_000_01_00	A01b_020_080_04_00	2	INTRODUCTION		0%	
+3	000011e1.sir	a01b	ja	90	A01b_010_010_01_00	test4_000_000_07_00	2	INTRODUCTION		0%	test4
+4	00009ed9.sir	a01d	en	73	A01d_010_000_01_00	A01d_010_161_03_00	3	::3rd class cabin::	a01d	73%	
+5	00001200.sir	a01d	ja	84	A01d_010_000_01_00	A01d_010_161_03_00	3	::3rd class cabin::		0%	
+6	00009eea.sir	a01e	en	328	A01e_010_000_01_00	A01e_060_080_03_00	4	::D Deck Hallway::	a01e	67%	
+7	0000121c.sir	a01e	ja	364	A01e_010_000_01_00	A01e_060_080_05_00	4	::D Deck Hallway::		0%	
+8	00009f13.sir	m10a	en	956	M10a_050_010_02_10	M10a_130_180_06_10	66	:In front of the 4 and 5 doors:	m10a	40%	
+9	000011d3.sir	m10a	ja	1124	M10a_050_010_01_00	M10a_130_180_06_10	66	:In front of the 4 and 5 doors:		0%	
+10	00009eec.sir	a11b	en	212	A11b_010_010_01_00	A11b_040_210_02_00	6	-Entering Door 4-	a11b	60%	
+11	0000121e.sir	a11b	ja	246	A11b_010_010_01_00	A11b_040_210_02_00	6	-Entering Door 4-		0%	
+12	00009f12.sir	a12b	en	66	A12b_010_010_01_00	A12b_020_120_06_00	9	:In a wide hallway:	a12b	80%	
+13	000011d0.sir	a12b	ja	71	A12b_010_010_01_00	A12b_020_120_06_00	9	:In a wide hallway:		0%	
+14	00009eef.sir	a12e	en	320	A12e_010_010_01_10	A12e_060_060_05_00	11	:In a hallway:	a12e	13%	
+15	00001225.sir	a12e	ja	385	A12e_010_010_01_00	A12e_060_060_05_00	11	:In a hallway:		0%	
+16	00009ee4.sir	b11b	en	197	B11b_010_010_01_00	B11b_040_070_04_00	31	-Entering Door 5-	b11b	87%	
+17	0000120f.sir	b11b	ja	222	B11b_010_010_01_00	B11b_040_070_04_00	31	-Entering Door 5-		0%	
+18	00009f0a.sir	b12b	en	90	B12b_010_010_01_00	B12b_030_050_01_00	35	:B Deck hallway:	b12b	93%	
+19	000011c1.sir	b12b	ja	109	B12b_010_010_01_00	B12b_030_050_01_00	35	:B Deck hallway:		0%	
+20	00009ee7.sir	b12e	en	288	B12e_010_010_01_00	B12e_060_060_04_00	37	:B Deck hallway:	b12e	87%	
+21	00001215.sir	b12e	ja	344	B12e_010_010_01_00	B12e_060_060_04_00	37	:B Deck hallway:		0%	
+22	00009ef2.sir	m20a	en	836	M20a_010_010_01_00	M20a_090_070_08_00	67	:Outside hospital room:	m20a	87%	
+23	0000122b.sir	m20a	ja	885	M20a_010_010_01_00	M20a_090_070_08_00	67	:Outside hospital room:		0%	
+24	00009ef6.sir	b21e	en	71	B21e_010_010_01_00	B21e_020_020_03_00	41	:C Deck hallway:	b21e	80%	
+25	0000122d.sir	b21e	ja	82	B21e_010_010_01_00	B21e_020_020_03_00	41	:C Deck hallway:		0%	
+26	00009efb.sir	a21e	en	68	A21e_010_010_01_00	A21e_020_020_03_00	15	:C Deck hallway:	a21e	127%	
+27	00001233.sir	a21e	ja	78	A21e_010_010_01_00	A21e_020_020_03_00	15	:C Deck hallway:		0%	
+28	00009f10.sir	c21b	en	281	C21b_010_010_01_00	C21b_040_013_02_10	54	:Large hospital room:	c21b	87%	
+29	000011cc.sir	c21b	ja	297	C21b_010_010_01_00	C21b_040_013_02_10	54	:Large hospital room:		0%	
+30	00009eee.sir	c21e	en	139	C21e_010_010_01_00	C21e_040_140_03_00	56	:C Deck hallway:	c21e	93%	
+31	00001223.sir	c21e	ja	152	C21e_010_010_01_00	C21e_040_140_03_00	56	:C Deck hallway:		0%	
+32	00009f21.sir	m30a	en	941	M30a_010_010_01_00	M30a_120_080_03_00	68	:Big hospital room:	m30a	93%	
+33	000011f2.sir	m30a	ja	1042	M30a_010_010_01_00	M30a_120_080_03_00	68	:Big hospital room:		0%	
+34	00009efc.sir	a31b	en	128	A31b_010_010_01_00	A31b_030_080_03_00	17	:Bottom Deck:	a31b	80%	
+35	00001238.sir	a31b	ja	144	A31b_010_010_01_00	A31b_030_080_03_00	17	:Bottom Deck:		0%	
+36	00009f1e.sir	a32b	en	80	A32b_010_010_01_10	A32b_010_200_04_30	20	::A Deck Hallway::	a32b	73%	
+37	000011eb.sir	a32b	ja	90	A32b_010_010_01_00	A32b_010_200_04_30	20	::A Deck Hallway::		0%	
+38	00009f00.sir	m40a	en	1179	M40a_010_010_01_00	M40a_130_030_02_00	69	:A Deck hallway:	m40a	73%	
+39	0000123f.sir	m40a	ja	1296	M40a_010_010_01_00	M40a_130_030_02_00	69	:A Deck hallway:		0%	
+40	00009efe.sir	a42b	en	42	A42b_010_010_01_00	A42b_010_090_07_00	25	::Bottom Deck, study::	a42b	53%	
+41	0000123c.sir	a42b	ja	43	A42b_010_010_01_00	A42b_010_090_07_00	25	::Bottom Deck, study::		0%	
+42	00009ef1.sir	c31b	en	125	C31b_010_010_01_00	C31b_030_050_03_00	58	:Bottom Deck:	a31b	80%	
+43	00001227.sir	c31b	ja	143	C31b_010_010_01_00	C31b_030_050_03_00	58	:Bottom Deck:		0%	
+44	00009f15.sir	c32b	en	32	C32b_010_010_01_00	C32b_010_070_03_00	61	:Bottom Deck:	c32b	100%	
+45	000011d5.sir	c32b	ja	40	C32b_010_010_01_00	C32b_010_070_03_00	61	:Bottom Deck:		0%	
+46	00009ef7.sir	b31b	en	152	B31b_010_010_01_00	B31b_030_150_03_00	43	:C Deck hallway:	b31b	60%	
+47	0000122f.sir	b31b	ja	168	B31b_010_010_01_00	B31b_030_150_03_00	43	:C Deck hallway:		0%	
+48	00009f19.sir	b32b	en	173	B32b_010_010_01_00	B32b_040_030_02_00	46	::Steam engine room::	b32b	93%	
+49	000011dd.sir	b32b	ja	181	B32b_010_010_01_00	B32b_040_030_02_00	46	::Steam engine room::		0%	
+50	00009f08.sir	bed1	en	203	Bed1_010_010_01_00	Bed1_030_190_04_00	49	:E Deck hallway:	bed1	73%	
+51	000011bf.sir	bed1	ja	258	Bed1_010_010_01_00	Bed1_030_190_04_00	49	:E Deck hallway:		0%	
+52	00009f1a.sir	bed2	en	534	Bed2_010_010_01_00	Bed2_090_081_04_00	50	:C Deck central staircase:	bed2	93%	
+53	000011df.sir	bed2	ja	643	Bed2_010_010_01_00	Bed2_090_081_04_00	50	:C Deck central staircase:		0%	
+54	00009efd.sir	bbad	en	114	Bbad_010_010_01_00	Bbad_030_111_13_00	48	:large hospital room:	bbad	93%	
+55	0000123a.sir	bbad	ja	120	Bbad_010_010_01_00	Bbad_030_111_13_00	48	:large hospital room:		0%	
+56	00009f05.sir	ced1	en	332	Ced1_010_010_01_10	Ced1_060_110_12_00	63	:Bottom Deck hallway:	ced1	67%	
+57	000011ba.sir	ced1	ja	352	Ced1_010_010_01_00	Ced1_060_110_12_00	63	:Bottom Deck hallway:		0%	
+58	00009f04.sir	abad	en	299	Abad_010_010_01_00	Abad_040_350_12_00	27	:B Deck central staircase, on the way to Door [9]:	m40a	80%	
+59	000011b6.sir	abad	ja	322	Abad_010_010_01_00	Abad_040_350_12_00	27	:B Deck central staircase, on the way to Door [9]:		0%	
+60	00009f27.sir	bed3	en	469	Bed3_010_010_01_00	Bed3_070_070_06_00	51	:Big hospital room:	bed3	80%	
+61	000011f7.sir	bed3	ja	521	Bed3_010_010_01_00	Bed3_070_070_06_00	51	:Big hospital room:		0%	
+62	00001213.sir	bed4	ja	989	Bed4_010_010_01_00	Bed4_130_280_03_00	52	:Big hospital room:		0%	
+63	00009f11.sir	aed1	en	437	Aed1_010_010_01_00	Aed1_050_160_02_00	28	::Bottom Deck, hallway::	aed1	67%	
+64	000011ce.sir	aed1	ja	517	Aed1_010_010_01_00	Aed1_050_160_02_00	28	::Bottom Deck, hallway::		0%	
+65	00009ec2.sir	aed2	en	966	A01b_010_010	PreB_000_000	29	::Bottom Deck, Incinerator::		0%	a01b,a01d,a01e,a11b,a11d,a12b,a12d,a12e,a21b,a21d,a21e,a31b,a31d,a32b,a32d,a41d,a42b,a42d,abad,aed1,aed3,b11b,b11d,b12b,b12d,b12e,b21b,b21d,b21e,b31b,b31d,b32b,b32d,bbad,bed1,bed2,bed3,bed4,c21b,c21d,c21e,c31b,c31d,c32b,c32d,ced1,m10a,m20a,m30a,m40a,preb
+66	00009f1f.sir	aed2	en	825	Aed2_010_010_01_00	Aed2_080_100_09_00	29	::Bottom Deck, Incinerator::	aed2	87%	
+67	000011ed.sir	aed2	ja	840	Aed2_010_010_01_00	Aed2_080_100_09_00	29	::Bottom Deck, Incinerator::		0%	
+68	00009edb.sir	aed3	en	197	Aed3_005_010_01_00	Aed3_030_090_06_00	30	::9 Years and 7 Months Ago, Hilltop::	aed3	87%	
+69	00001204.sir	aed3	ja	201	Aed3_005_010_01_00	Aed3_030_090_06_00	30	::9 Years and 7 Months Ago, Hilltop::		0%	
+70	00009f0b.sir	a11d	en	636	A11d_010_010_01_00	A11d_040_440_03_00		(tag not in DS script)	a11	107%	
+71	000011c5.sir	a11d	ja	677	A11d_010_010_01_00	A11d_040_440_03_00		(tag not in DS script)		0%	
+72	00009edd.sir	a12d	en	467	A12d_010_010_01_00	A12d_040_310_03_00		(tag not in DS script)	a12	87%	
+73	00001206.sir	a12d	ja	508	A12d_010_010_01_00	A12d_040_310_03_00		(tag not in DS script)		0%	
+74	00009f1c.sir	a21b	en	235	A21b_010_020_01_00	A21b_030_120_05_00		(tag not in DS script)	b21e	127%	
+75	000011e6.sir	a21b	ja	262	A21b_010_020_01_00	A21b_030_120_05_00		(tag not in DS script)		0%	
+76	00009ee9.sir	a21d	en	536	A21d_010_010_01_00	A21d_020_680_05_20		(tag not in DS script)	a21	80%	
+77	00001219.sir	a21d	ja	602	A21d_010_010_01_00	A21d_020_680_05_20		(tag not in DS script)		0%	
+78	00009f1b.sir	a31d	en	329	A31d_010_010_01_00	A31d_090_080_04_00		(tag not in DS script)	a31	53%	
+79	000011e3.sir	a31d	ja	385	A31d_010_010_01_00	A31d_090_080_04_00		(tag not in DS script)		0%	
+80	00009eed.sir	a32d	en	469	A32d_010_010_01_00	A32d_020_760_03_00		(tag not in DS script)	a32	73%	
+81	00001220.sir	a32d	ja	524	A32d_010_010_01_00	A32d_020_760_03_00		(tag not in DS script)		0%	
+82	00009ef9.sir	a41d	en	316	A41d_010_010_02_10	A41d_010_990_02_00		(tag not in DS script)	a41	127%	
+83	00001231.sir	a41d	ja	390	A41d_010_010_01_00	A41d_010_990_02_00		(tag not in DS script)		0%	
+84	00009f1d.sir	a42d	en	651	A42d_010_010_01_00	A42d_080_420_05_00		(tag not in DS script)	a42	40%	
+85	000011e8.sir	a42d	ja	1006	A42d_010_010_01_00	A42d_080_420_05_00		(tag not in DS script)		0%	
+86	00009f07.sir	b11d	en	72	B11d_010_010_01_00	B11d_020_100_02_00		(tag not in DS script)	b11	87%	
+87	000011bd.sir	b11d	ja	78	B11d_010_010_01_00	B11d_020_100_02_00		(tag not in DS script)		0%	
+88	00009f28.sir	b12d	en	28	B12d_010_010_01_00	B12d_010_090_03_00		(tag not in DS script)	b12	80%	
+89	000011f9.sir	b12d	ja	32	B12d_010_010_01_00	B12d_010_090_03_00		(tag not in DS script)		0%	
+90	00009f17.sir	b21b	en	227	B21b_010_020_01_00	B21b_040_180_04_00		(tag not in DS script)	b21e	127%	
+91	000011da.sir	b21b	ja	246	B21b_010_020_01_00	B21b_040_180_04_00		(tag not in DS script)		0%	
+92	00009ee3.sir	b21d	en	313	B21d_010_010_01_00	B21d_020_100_02_00		(tag not in DS script)	b21	87%	
+93	0000120d.sir	b21d	ja	335	B21d_010_010_01_00	B21d_020_100_02_00		(tag not in DS script)		0%	
+94	00009f16.sir	b31d	en	108	B31d_010_010_01_00	B31d_010_340_02_00		(tag not in DS script)	b31	93%	
+95	000011d7.sir	b31d	ja	127	B31d_010_010_01_00	B31d_010_340_02_00		(tag not in DS script)		0%	
+96	00009ee5.sir	b32d	en	204	B32d_010_010_01_10	B32d_020_130_03_00		(tag not in DS script)	b32	67%	
+97	00001211.sir	b32d	ja	225	B32d_010_010_01_00	B32d_020_130_03_00		(tag not in DS script)		0%	
+98	00009eda.sir	c21d	en	134	C21d_010_010_01_00	C21d_030_102_02_00		(tag not in DS script)	c21	100%	
+99	00001202.sir	c21d	ja	138	C21d_010_010_01_00	C21d_030_102_02_00		(tag not in DS script)		0%	
+100	00009f0d.sir	c31d	en	233	C31d_010_010_00_00	C31d_050_070_03_00		(tag not in DS script)	c31	73%	
+101	000011c7.sir	c31d	ja	326	C31d_010_010_00_00	C31d_050_070_03_00		(tag not in DS script)		0%	
+102	00009edf.sir	c32d	en	173	C32d_010_010_01_00	C32d_020_100_05_00		(tag not in DS script)	c32	80%	
+103	00001208.sir	c32d	ja	195	C32d_010_010_01_00	C32d_020_100_05_00		(tag not in DS script)		0%	
+104	00009ef4.sir	common	en	2	common_000_000_01_00	common_000_000_02_00		(tag not in DS script)		0%	
+105	000011ef.sir	common	ja	2	common_000_000_01_00	common_000_000_02_00		(tag not in DS script)		0%	
+106	000011fe.sir	debug	ja	1	Debug_000_000_01_00	Debug_000_000_01_00		(tag not in DS script)		0%	
+107	00001217.sir	op	ja	1	OP_000_000_01_00	OP_000_000_01_00		(tag not in DS script)		0%	
+108	00009f25.sir	prea	en	12	PreA_000_000_01_00	PreA_000_000_10_00		(tag not in DS script)	bbad	200%	
+109	000011f4.sir	prea	ja	12	PreA_000_000_01_00	PreA_000_000_10_00		(tag not in DS script)		0%	
+110	00009ee2.sir	preb	en	12	PreB_000_000_01_00	PreB_000_000_10_00		(tag not in DS script)	bbad	200%	
+111	0000120b.sir	preb	ja	12	PreB_000_000_01_00	PreB_000_000_10_00		(tag not in DS script)		0%	
+112	00001197.sir	select	en	2	SELECT_A31d_020	SELECT_M40a_090		(tag not in DS script)		0%	
+113	00009ec8.sir	select	en	2	SELECT_A31d_020	SELECT_M40a_090		(tag not in DS script)		0%	
+114	000011b8.sir	start	ja	20	A01b_000_000_01_00	A01b_000_000_01_00		(tag not in DS script)		0%	a01b
+115	00009ee0.sir	start	ja	21	A01b_000_000_01_00	A01b_000_000_01_00		(tag not in DS script)		0%	a01b
+116	000011fb.sir	test2	ja	1	test2_000_000_01_00	test2_000_000_01_00		(tag not in DS script)		0%	
+117	00001236.sir	test2	ja	63	test2_000_000_01_00	test2_000_000_57_00		(tag not in DS script)		0%	
+118	000011c3.sir	test3	ja	286	test3_000_000_01_00	test3_000_000_99_00		(tag not in DS script)		0%	
