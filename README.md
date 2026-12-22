@@ -9,6 +9,6 @@ A command should look something like this `python ze_archive.py repack ze1_data.
 
 The `sir_tool.py` file can be used to convert .sir files to .tsv and .tsv to .sir files. 
 A command for building files back into their original .sir format may look something like this using the `build` command, `python sir_tool.py build script.tsv 00009ed9.sir --original 00009ed9_original.sir`. `00009ed9.sir` should be the name of the resulting .sir file you'd like to create and `script.tsv` should be the name of the .tsv file you are converting. `--orginal` can be added in conjunction with the original .sir file in order to see how many bytes difference in size the new and the old one are which may be useful for debugging purposes. 
-A command for converting to .tsv may look something like this using the `exctract` command, `sir_tool.py extract 00009f13.sir script.tsv`. `00009f13.sir` should be the name of whatever .sir file you'd like to convert to .tsv. `script.tsv` should be what you want the resulting .tsv file to be named. 
+A command for converting to .tsv may look something like this using the `exctract` command, `python sir_tool.py extract 00009f13.sir script.tsv`. `00009f13.sir` should be the name of whatever .sir file you'd like to convert to .tsv. `script.tsv` should be what you want the resulting .tsv file to be named. 
 
 The `story_order.tsv` file, denotes various .sir files and which parts of the story they may correspond to by percentage when comparing it to the DS script. From the ones I've checked, it's so far been accurate.
